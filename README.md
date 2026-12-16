@@ -1,7 +1,7 @@
 # GitIgnoreMarkup — 独立 .gitignore 标记/逆向标记系统（C++）
 
 > 通用 .gitignore 行解析/序列化 + 图形化编辑对话框组件。
-> 发布协议：**LGPL-2.1**（见 `LICENSE`）。命名空间 `GitIgnoreMarkup`，
+> 发布协议：**OIHS 1.1**（见 `LICENSE`）。命名空间 `GitIgnoreMarkup`，
 > 仅依赖 Qt6 + HiBerGUILibrary，可复用于任意 C++/Qt 项目。
 
 ## 这是什么
@@ -28,7 +28,7 @@
 GitIgnoreMarkup/
 ├── CMakeLists.txt          # 自包含: project + find_package(Qt6/nlohmann_json) + 库 + 示例
 ├── vcpkg.json              # 依赖: nlohmann-json + webview2 (vcpkg 单一 manifest: 须含 HiBerGUILibCPP 子模块 find_package 所需包)
-├── LICENSE                 # LGPL-2.1
+├── LICENSE                 # OIHS 1.1
 ├── README.md
 ├── .gitmodules             # HiBerGUILibCPP (git submodule, 提供 HiBerGUILibrary)
 ├── HiBerGUILibCPP/         # git submodule (独立构建时自动引入; 宿主提供 target 时跳过)
@@ -121,4 +121,11 @@ const QString out = GitIgnoreMarkup::serialize(lines);
 
 ## 许可证
 
-LGPL-2.1（GNU Lesser General Public License v2.1），见 `LICENSE`。
+本项目采用 **OH IT'S HiBer'S SHIT 私有许可证（OIHS）版本 1.1**。OIHS 是私有、源码可用的许可证，不是开源许可证，不向公众授予使用许可。
+
+除 OIHS 1.1 明确允许的情形外，任何使用均须取得单独的书面 OIHS-UAL；商业使用须取得明确允许商业使用的 UAL。官方发布的二进制发行文件可无需 UAL 用于非商业用途。贡献受 OIHS-CLA 管辖（参见 https://github.com/HiBer2007/OIHS）。
+
+- 英文正式文本：[LICENSE](LICENSE)
+- 中文译本：[LICENSE.CN](LICENSE.CN)
+
+SPDX-License-Identifier: LicenseRef-OIHS-1.1
